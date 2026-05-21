@@ -1,0 +1,41 @@
+name: Weekly Data Sync
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Monday 06:00 UTC
+  workflow_dispatch: # Manual trigger
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Sync DLTC league fixtures
+        run: npm run sync:dltc
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
+      - name: Sync TI tournament results
+        run: npm run sync:ti
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
+      - name: Upload sync summaries
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-summaries
+          path: |
+            scrapers/data/dltc-sync-summary.json
+            scrapers/data/ti-sync-summary.json
+          retention-days: 30

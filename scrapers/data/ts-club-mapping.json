@@ -1,0 +1,558 @@
+{
+  "carraig-ltc": {
+    "tsClubId": "4146CC0F-6E9A-44BA-8F43-74D14B614308",
+    "name": "Carraig LTC"
+  },
+  "blackrock": {
+    "tsClubId": "4DC53830-4EC4-457C-9CE3-E4EF72603F56",
+    "name": "Blackrock"
+  },
+  "claremont-railway-lawn-tennis-club": {
+    "tsClubId": "9F5667F3-7CF5-4531-8089-5FE9B527C90C",
+    "name": "Claremont Railway Lawn Tennis Club"
+  },
+  "leinster-cricket-club": {
+    "tsClubId": "1E5A1975-84DA-456D-8CF2-E9CBA4B0DBE3",
+    "name": "Leinster Cricket Club"
+  },
+  "kilternan-parish-ltc": {
+    "tsClubId": "8DB86F43-FA5A-4837-B80E-4B7ED203B9B9",
+    "name": "Kilternan Parish LTC"
+  },
+  "leixlip-tc": {
+    "tsClubId": "4B016D50-4CA0-4383-818E-883E6E494FAD",
+    "name": "Leixlip TC"
+  },
+  "abbeyleix-ltc": {
+    "tsClubId": "3468A5C0-A399-4F09-BE5A-CFC0E2F01FAD",
+    "name": "Abbeyleix LTC"
+  },
+  "meadowvale-ltc": {
+    "tsClubId": "BF5560E9-891D-420A-AE29-55314843B3B5",
+    "name": "Meadowvale LTC"
+  },
+  "dunboyne-ltc": {
+    "tsClubId": "A0EAA9FF-43B1-4F7E-9237-05186A8DCF2C",
+    "name": "Dunboyne LTC"
+  },
+  "laytownbettystown-ltc": {
+    "tsClubId": "1F3AAC53-BB26-4402-B295-D37BDFE936F5",
+    "name": "Laytown/Bettystown LTC"
+  },
+  "pslc-portmarnock-ltc": {
+    "tsClubId": "DE74F30D-F820-4110-919A-FBD8B4ABC5FB",
+    "name": "PSLC (Portmarnock) LTC"
+  },
+  "sandycove-ltc": {
+    "tsClubId": "68E87B75-A5C3-4A43-AD63-394C19B51C94",
+    "name": "Sandycove LTC"
+  },
+  "skerries-lawn-tennis-club": {
+    "tsClubId": "74006382-F98C-4821-8672-BB206B75EDEA",
+    "name": "Skerries Lawn Tennis Club"
+  },
+  "stackallen-lawn-tennis-and-pitch-putt-club": {
+    "tsClubId": "CE0E96C1-3853-4D1D-B184-11CE800C2779",
+    "name": "Stackallen Lawn Tennis and Pitch & Putt Club"
+  },
+  "glenalbyn-tennis-club": {
+    "tsClubId": "595847AF-2CDA-4C74-90DC-367A5D7D99AA",
+    "name": "Glenalbyn Tennis Club"
+  },
+  "monkstown-ltc-dublin": {
+    "tsClubId": "75AB5868-2CD2-4F1E-818B-56328090AB72",
+    "name": "Monkstown LTC Dublin"
+  },
+  "david-lloyd-riverview": {
+    "tsClubId": "4824B582-E44E-4B14-96CA-E7FA6D0D7C62",
+    "name": "David Lloyd Riverview"
+  },
+  "stratford": {
+    "tsClubId": "79223780-9EFC-4A2A-B6FA-4CAB117B2A61",
+    "name": "Stratford"
+  },
+  "trackside-ltc": {
+    "tsClubId": "A4ED720B-5B9F-4D64-902A-DA0FE61A1407",
+    "name": "Trackside LTC"
+  },
+  "westwood-leopardstown": {
+    "tsClubId": "2C58842C-FF6C-44F4-AC8D-EF90D0D48809",
+    "name": "Westwood Leopardstown"
+  },
+  "tullamore-tc": {
+    "tsClubId": "D3DABB6F-6FEE-4C41-8D6D-BCDEFDB90807",
+    "name": "Tullamore TC"
+  },
+  "rockfield": {
+    "tsClubId": "89366469-73CB-4E43-9507-114869EDDBCC",
+    "name": "Rockfield Tennis Club"
+  },
+  "saptc": {
+    "tsClubId": "E186C496-93A7-4CEA-BE56-7E620CCEFB36",
+    "name": "St Annes Park Tennis Club"
+  },
+  "north-kildare": {
+    "tsClubId": "86BD3335-B2AA-4739-AAF7-7F55FA40F27D",
+    "name": "North Kildare"
+  },
+  "ashbourne-tennis-club": {
+    "tsClubId": "036BB900-EB44-46C6-8D63-3D16CF9A69E9",
+    "name": "Ashbourne Tennis Club"
+  },
+  "enniskerry": {
+    "tsClubId": "4A55023D-30A1-4587-AF4F-30C5A68B61F4",
+    "name": "Enniskerry"
+  },
+  "ballinlough-tennis-club": {
+    "tsClubId": "1E5E2BD8-A9E0-4123-A0EA-BF74D1190180",
+    "name": "Ballinlough Tennis Club"
+  },
+  "bishopstown-ltc": {
+    "tsClubId": "D39BEDE2-6C89-4B20-95A9-24E2EEB452F7",
+    "name": "Bishopstown LTC"
+  },
+  "tennis-munster": {
+    "tsClubId": "B9CC0B15-64D6-4F20-9A85-EFFD2DEC7158",
+    "name": "Tennis Munster"
+  },
+  "athlone-tennis-club": {
+    "tsClubId": "56641597-7947-430F-81F6-6A71004330E2",
+    "name": "Athlone Tennis Club"
+  },
+  "argideen-vale-lawn-tennis-croquet-club": {
+    "tsClubId": "B7762D22-4EED-4002-9316-709FD1FD3D39",
+    "name": "Argideen Vale Lawn Tennis & Croquet Club"
+  },
+  "ashbrook-lawn-tennis-club": {
+    "tsClubId": "4D2A3932-F1A0-4144-9EF2-A9652F67B3E5",
+    "name": "Ashbrook Lawn Tennis Club"
+  },
+  "causeway-tbc": {
+    "tsClubId": "D394F149-02FD-4599-80FF-C191D673348D",
+    "name": "Causeway T&BC"
+  },
+  "tennis-connacht": {
+    "tsClubId": "F55FACD0-2C41-4039-9ACB-54FC3C24B73C",
+    "name": "Tennis Connacht"
+  },
+  "tennis-leinster": {
+    "tsClubId": "1E5A1975-84DA-456D-8CF2-E9CBA4B0DBE3",
+    "name": "Tennis Leinster"
+  },
+  "tennis-ireland": {
+    "tsClubId": "B91C444E-7C5D-4489-A872-1528876BA11D",
+    "name": "Tennis Ireland"
+  },
+  "bective-tc": {
+    "tsClubId": "2C7ABD92-3D81-4C34-BB9E-0438164EAAC4",
+    "name": "Bective TC"
+  },
+  "castleknock-ltc": {
+    "tsClubId": "60336612-3A4B-49F4-80E6-639E27A40EF8",
+    "name": "Castleknock LTC"
+  },
+  "arklow-tennis-club": {
+    "tsClubId": "79E056E2-FC8F-4E7F-AE84-2266F1A4AD8D",
+    "name": "Arklow Tennis Club"
+  },
+  "causeway-tennis-club": {
+    "tsClubId": "D394F149-02FD-4599-80FF-C191D673348D",
+    "name": "Causeway Tennis Club"
+  },
+  "clane-lawn-tennis-club": {
+    "tsClubId": "B3F6DCB4-46CE-4D65-8DA1-453943045E9A",
+    "name": "Clane Lawn Tennis Club"
+  },
+  "rathgar-tennis-club": {
+    "tsClubId": "835EDF19-F1D2-4B54-BDA0-154CDB9B43AA",
+    "name": "Rathgar Tennis Club"
+  },
+  "newtownpark-tennis-club": {
+    "tsClubId": "2177FD39-7DB7-44FF-8348-8A8D871F1F22",
+    "name": "Newtownpark Tennis Club"
+  },
+  "carrickmines-croquet-lawn-tennis-club": {
+    "tsClubId": "1B0C24DC-F923-4D64-9C4F-5036471EAD69",
+    "name": "Carrickmines Croquet & Lawn Tennis Club"
+  },
+  "balrothery-balbriggan-tennis-club": {
+    "tsClubId": "59786F29-6D4E-4C41-9A04-471092DC934D",
+    "name": "Balrothery Balbriggan Tennis Club"
+  },
+  "brookfield-tc": {
+    "tsClubId": "EDD52343-F97D-4A46-B191-CAB14882BDB8",
+    "name": "Brookfield TC"
+  },
+  "douglas-lawn-tennis-club": {
+    "tsClubId": "F2AA49B9-629C-44BC-A8F3-E36E1737314F",
+    "name": "Douglas Lawn Tennis Club"
+  },
+  "ballina-tennis-club": {
+    "tsClubId": "9AA09954-3A74-4CCA-AEB5-BFB55CD9DA5D",
+    "name": "Ballina Tennis Club"
+  },
+  "ballyjamesduff-tennis-club": {
+    "tsClubId": "F2678925-BFF5-4972-9752-5D4794EB01A9",
+    "name": "Ballyjamesduff Tennis Club"
+  },
+  "ballypatrick-sc": {
+    "tsClubId": "3020A0C4-AC52-4F31-96B9-99EEB6A7907D",
+    "name": "Ballypatrick SC"
+  },
+  "hillbrook-ltc": {
+    "tsClubId": "C0BB77F3-2A39-49FC-B5EC-ECD85F60E24F",
+    "name": "Hillbrook LTC"
+  },
+  "claremorris-tennis-club": {
+    "tsClubId": "58DFF1BC-B3B5-4A42-BDE8-FE868DE7BD56",
+    "name": "Claremorris Tennis Club"
+  },
+  "crosshaven-tennis-club": {
+    "tsClubId": "FCC67DA1-59C8-47FB-89FD-01935E3960E3",
+    "name": "Crosshaven Tennis Club"
+  },
+  "donabate-portrane-tennis-club": {
+    "tsClubId": "58ABE61F-5F53-4FA8-9093-DD9BD984F5AA",
+    "name": "Donabate Portrane Tennis Club"
+  },
+  "kells-tennis-club": {
+    "tsClubId": "740D0AAB-123B-4754-B5F7-132C5399F3CF",
+    "name": "Kells Tennis Club"
+  },
+  "kilfeacle-community-tennis-club": {
+    "tsClubId": "4F47EE65-6919-481B-B143-5CDC238FDFD3",
+    "name": "Kilfeacle Community Tennis Club"
+  },
+  "kinsale-tennis-club": {
+    "tsClubId": "BF723630-36A4-41ED-9563-43F0B46F2DD3",
+    "name": "Kinsale Tennis Club"
+  },
+  "larkspur-park-tennis-club": {
+    "tsClubId": "BC5E354A-FBED-4804-836D-754B5571F349",
+    "name": "Larkspur Park Tennis Club"
+  },
+  "fitzwilliam-lawn-tennis-club": {
+    "tsClubId": "BE964022-4627-4419-A43D-E518678BF433",
+    "name": "Fitzwilliam Lawn Tennis Club"
+  },
+  "athy-tc": {
+    "tsClubId": "45AF5C7D-6A16-43A9-A655-79312FCD129D",
+    "name": "Athy TC"
+  },
+  "ballinlough-tc": {
+    "tsClubId": "1E5E2BD8-A9E0-4123-A0EA-BF74D1190180",
+    "name": "Ballinlough TC"
+  },
+  "ballycastle-tc": {
+    "tsClubId": "0B16B7C1-619B-4120-9C16-72D30C5F1963",
+    "name": "Ballycastle TC"
+  },
+  "bandon-ltc": {
+    "tsClubId": "8E44D6E9-5C07-41A0-8743-0FD1EC2A6C68",
+    "name": "Bandon LTC"
+  },
+  "bangor-lawn-tennis-club": {
+    "tsClubId": "12D4F07F-149B-412F-9F4F-772E2F796916",
+    "name": "Bangor Lawn Tennis Club"
+  },
+  "belfast-boat-club": {
+    "tsClubId": "F5B641EF-02BE-4A33-874E-03FFB3035786",
+    "name": "Belfast Boat Club"
+  },
+  "carlow-lawn-tennis-club": {
+    "tsClubId": "C6B2CF37-8E50-42F7-909A-0700F8B40391",
+    "name": "Carlow Lawn Tennis Club"
+  },
+  "carrigaline-tc": {
+    "tsClubId": "B77D8FBF-3A71-465E-AF17-6B844672A29F",
+    "name": "Carrigaline TC"
+  },
+  "castlebar-tc": {
+    "tsClubId": "4653C909-7DFD-4423-8741-CFB52EE726CA",
+    "name": "Castlebar TC"
+  },
+  "castleview-lawn-tennis-club": {
+    "tsClubId": "7368591F-34D5-485A-8F23-73C8F90B5199",
+    "name": "Castleview Lawn Tennis Club"
+  },
+  "catholic-institute-athletic-club-tennis-club": {
+    "tsClubId": "19F2B86C-74B3-416D-99A6-E6E1F38E9D46",
+    "name": "Catholic Institute Athletic Club – Tennis Club"
+  },
+  "cavan-ltc": {
+    "tsClubId": "1AE23CFD-0916-45EA-9E91-DAAA8898D766",
+    "name": "Cavan LTC"
+  },
+  "cavehill-tennis-club": {
+    "tsClubId": "12A11C6E-E46D-4212-BF01-6EF49CCDB2A3",
+    "name": "Cavehill Tennis Club"
+  },
+  "celbridge-tennis-club": {
+    "tsClubId": "DF7F09BF-6C2A-48F3-9E75-4F89E5D77AF4",
+    "name": "Celbridge Tennis Club"
+  },
+  "charleville-lawn-tennis-club": {
+    "tsClubId": "90787A85-07B8-42C7-8250-ACC154673FC1",
+    "name": "Charleville Lawn Tennis Club"
+  },
+  "ciyms": {
+    "tsClubId": "FF46A17F-FD6E-4F1F-B66D-CDDB41479213",
+    "name": "CIYMS"
+  },
+  "clontarf-lawn-tennis-club": {
+    "tsClubId": "4C3401B6-4222-445B-A618-541FE5325292",
+    "name": "Clontarf Lawn Tennis Club"
+  },
+  "co-wicklow-lawn-tennis-club": {
+    "tsClubId": "3E247930-82B9-468A-963B-70CF18FAA62E",
+    "name": "Co. Wicklow Lawn Tennis Club"
+  },
+  "county-tipperary-ltc": {
+    "tsClubId": "622E82BB-E900-46DC-A380-D00BFFDD4138",
+    "name": "County Tipperary LTC"
+  },
+  "david-lloyd-belfast": {
+    "tsClubId": "F83AAC2C-CC37-41A1-BBE0-8179A9F94279",
+    "name": "David Lloyd Belfast"
+  },
+  "de-vesci-lawn-tennis-club": {
+    "tsClubId": "040E226B-AC52-415F-846C-0EAC8363506C",
+    "name": "De Vesci Lawn Tennis Club"
+  },
+  "deerpark-tennis-club": {
+    "tsClubId": "6EADD7F0-8055-4AD8-8B2F-0AB7455100A3",
+    "name": "Deerpark Tennis Club"
+  },
+  "donnybrook-lawn-tennis-club": {
+    "tsClubId": "5F8964BD-1FA2-4230-AFA6-89C047B7509E",
+    "name": "Donnybrook Lawn Tennis Club"
+  },
+  "downshire-tennis-club": {
+    "tsClubId": "F617AB8F-521B-4DF1-BE0E-CAC58719282B",
+    "name": "Downshire Tennis Club"
+  },
+  "elm-park-gsc": {
+    "tsClubId": "F8104FFB-05BB-4D79-BDF7-2D55FC0E753C",
+    "name": "Elm Park G&SC"
+  },
+  "enniskillen-tc": {
+    "tsClubId": "3E554924-46AB-4982-AFC1-14C7B8D25DC9",
+    "name": "Enniskillen TC"
+  },
+  "fountainstown-tennis-club": {
+    "tsClubId": "29D34DED-55E1-498F-B3BA-C17A32F1F874",
+    "name": "Fountainstown Tennis Club"
+  },
+  "galway-ltc": {
+    "tsClubId": "3B9A4894-DBB9-4900-BD4C-6E0740541357",
+    "name": "Galway LTC"
+  },
+  "garryduff-sports-centre-tennis-club": {
+    "tsClubId": "4102F43D-BDF9-4059-821D-CE961966D176",
+    "name": "Garryduff Sports Centre – Tennis Club"
+  },
+  "glasnevin-lawn-tennis-club": {
+    "tsClubId": "DD38D496-1A6F-45E2-A1B6-6DF1A86553A3",
+    "name": "Glasnevin Lawn Tennis Club"
+  },
+  "glenageary-lawn-tennis-club": {
+    "tsClubId": "E037A97D-DA05-4395-B2AE-0E38A9557C49",
+    "name": "Glenageary Lawn Tennis Club"
+  },
+  "gorey-tennis-club": {
+    "tsClubId": "5826F5ED-1B0F-44D0-AB90-5CA5900AC49E",
+    "name": "Gorey Tennis Club"
+  },
+  "greystones-lawn-tennis-club": {
+    "tsClubId": "1F6BBBA9-A4BE-48EE-B424-102EEC6B6408",
+    "name": "Greystones Lawn Tennis Club"
+  },
+  "hilden-tc": {
+    "tsClubId": "E78D1658-916A-46B6-8759-598056F4C376",
+    "name": "Hilden TC"
+  },
+  "hillview-sports-club": {
+    "tsClubId": "64B275A4-76D9-4D6F-AA0D-2D8F9A840B77",
+    "name": "Hillview Sports Club"
+  },
+  "irvinestown-tc": {
+    "tsClubId": "0581C5AC-E6C4-4943-9086-BF1DE5E0A841",
+    "name": "Irvinestown TC"
+  },
+  "kilkenny-county-city-ltc": {
+    "tsClubId": "758AC716-7D14-41C2-8125-285A6AEF95FE",
+    "name": "Kilkenny County & City LTC"
+  },
+  "killaloe-ballina-tc": {
+    "tsClubId": "5AE45A9D-ECCF-47B9-A245-55C74F09A81F",
+    "name": "Killaloe Ballina TC"
+  },
+  "lakewood-tennis-club": {
+    "tsClubId": "DB9DD309-F645-46F7-92D5-81D6DC6C246B",
+    "name": "Lakewood Tennis Club"
+  },
+  "lansdowne-ltc": {
+    "tsClubId": "EA94A78D-7289-4038-8D0C-0D68FE5B51AA",
+    "name": "Lansdowne LTC"
+  },
+  "laytown-and-bettystown-lawn-tennis-club": {
+    "tsClubId": "1F3AAC53-BB26-4402-B295-D37BDFE936F5",
+    "name": "Laytown and Bettystown Lawn Tennis Club"
+  },
+  "leopardstown-tennis-club": {
+    "tsClubId": "58555DDC-0F85-41D9-8FA0-14E185D065C9",
+    "name": "Leopardstown Tennis Club"
+  },
+  "letterkenny-ltc": {
+    "tsClubId": "D9450E8D-26FD-4B52-8157-B1032F682C4F",
+    "name": "Letterkenny LTC"
+  },
+  "limavady-recreation-club": {
+    "tsClubId": "AF93D905-739D-40F7-A628-EA00F0497E51",
+    "name": "Limavady Recreation Club"
+  },
+  "limerick-ltc": {
+    "tsClubId": "77A40AE8-EECC-4EC2-B93F-051C6AA9C894",
+    "name": "Limerick LTC"
+  },
+  "lisburn-tc": {
+    "tsClubId": "17B9C8A5-08B9-49F2-B817-BB2980E77E47",
+    "name": "Lisburn TC"
+  },
+  "longford-tennis-club": {
+    "tsClubId": "E9E52F87-EA76-42A1-A971-FF4F6BB73511",
+    "name": "Longford Tennis Club"
+  },
+  "lower-aghada-tc": {
+    "tsClubId": "A321CFA5-0D32-4EAF-B97B-CDED3B7262A2",
+    "name": "Lower Aghada TC"
+  },
+  "malahide-ltc": {
+    "tsClubId": "4CD38016-D37A-4E0D-81B2-3219ABD55FD8",
+    "name": "Malahide LTC"
+  },
+  "mallow-tc": {
+    "tsClubId": "8EB01982-5D49-43A2-BB4D-6C056BDDE51C",
+    "name": "Mallow TC"
+  },
+  "mitchelstown-tc": {
+    "tsClubId": "49E8F9CC-C6C3-48A6-95A4-9C0336F257D1",
+    "name": "Mitchelstown TC"
+  },
+  "monaleen-gaa-tc": {
+    "tsClubId": "D9D40E2B-A951-4E7D-A93F-45D314F459CC",
+    "name": "Monaleen GAA TC"
+  },
+  "monkstown-lawn-tennis-croquet-club": {
+    "tsClubId": "06F5A8FA-EFE8-4D72-AEA7-957804ADC34B",
+    "name": "Monkstown Lawn Tennis & Croquet Club"
+  },
+  "mount-pleasant-lawn-tennis-club": {
+    "tsClubId": "2B1F1EBB-3405-46A4-9F9A-053676A7E744",
+    "name": "Mount Pleasant Lawn Tennis Club"
+  },
+  "mullingar-tennis-badminton-club": {
+    "tsClubId": "02E91BA5-A1ED-4B32-BAD5-B0855E1C29DF",
+    "name": "Mullingar Tennis & Badminton Club"
+  },
+  "naas-ltc": {
+    "tsClubId": "9C5C9DED-55D6-4E89-B118-ABF6DCF392ED",
+    "name": "Naas LTC"
+  },
+  "nenagh-ltc": {
+    "tsClubId": "E618B60A-39D8-42D9-9801-7AC99CC46225",
+    "name": "Nenagh LTC"
+  },
+  "omagh-ltc": {
+    "tsClubId": "30F9C4BF-8A92-4C3E-97BB-514780D0AA16",
+    "name": "Omagh LTC"
+  },
+  "whitechurch-tennis-club": {
+    "tsClubId": "A42CB5C1-2C05-433B-BB06-C092BF842F5A",
+    "name": "Whitechurch Tennis Club"
+  },
+  "portadown-lawn-tennis-club": {
+    "tsClubId": "13E301D4-6F67-45AB-A2E2-C9CCC565B596",
+    "name": "Portadown Lawn Tennis Club"
+  },
+  "ratoath-tennis-club": {
+    "tsClubId": "B569B8E7-7CC7-4577-914B-D4F6B94E1946",
+    "name": "Ratoath Tennis Club"
+  },
+  "rosanna-ltc": {
+    "tsClubId": "2B5F4DEC-23FC-4387-905C-28EC69355D88",
+    "name": "Rosanna LTC"
+  },
+  "rushbrooke-ltc": {
+    "tsClubId": "D26D8B44-06F3-422C-BF64-947FA8B37232",
+    "name": "Rushbrooke LTC"
+  },
+  "shankill-tennis-club": {
+    "tsClubId": "739DC572-6F82-4F89-BC1E-66CB9E5617D6",
+    "name": "Shankill Tennis Club"
+  },
+  "sligo-tc": {
+    "tsClubId": "1BBA2A9C-5363-41E2-A9F2-96D582B7FAC5",
+    "name": "Sligo TC"
+  },
+  "st-michaels-lawn-tennis-club": {
+    "tsClubId": "6AA2B33E-A347-4851-A044-BC1159BB47A2",
+    "name": "St Michaels Lawn Tennis Club"
+  },
+  "sutton-ltc": {
+    "tsClubId": "E9F117ED-9A6D-49E2-B445-E2BF2FA974A1",
+    "name": "Sutton LTC"
+  },
+  "swords-lawn-tennis-club": {
+    "tsClubId": "89CDBF99-7864-445B-AF87-6BFCA54D9668",
+    "name": "Swords Lawn Tennis Club"
+  },
+  "templeogue-tc": {
+    "tsClubId": "999651B1-6990-47BA-B8D5-E57FED3D3D20",
+    "name": "Templeogue TC"
+  },
+  "terenure-cym": {
+    "tsClubId": "4A4D752D-827D-4264-9714-38CD6F3B0957",
+    "name": "Terenure (CYM)"
+  },
+  "tralee-tennis-club": {
+    "tsClubId": "F9CD28E3-D74F-4E18-84EF-4F877787E920",
+    "name": "Tralee Tennis Club"
+  },
+  "tramore-tennis-club": {
+    "tsClubId": "73BF9D47-60FD-43A9-9406-887755C00569",
+    "name": "Tramore Tennis Club"
+  },
+  "tullow-south-leinster-tennis-sports-club": {
+    "tsClubId": "B3BE50F5-04FA-4E42-A6ED-2B7762A92AD1",
+    "name": "Tullow & South Leinster Tennis & Sports Club"
+  },
+  "westport-tennis-club": {
+    "tsClubId": "3E0140A5-7BAD-4C4E-916F-073161EBCBBD",
+    "name": "Westport Tennis Club"
+  },
+  "wexford-harbour-boat-tennis-club": {
+    "tsClubId": "858C24AF-6357-4540-8781-C622494C3967",
+    "name": "Wexford Harbour Boat & Tennis Club"
+  },
+  "wicklow-tennis-club": {
+    "tsClubId": "ADB364B8-0CBA-45A1-AEBA-8B496EA311C6",
+    "name": "Wicklow Tennis Club"
+  },
+  "windsor-ltc": {
+    "tsClubId": "0150D46E-A8F3-40B6-97A4-E7B662480BBE",
+    "name": "Windsor LTC"
+  },
+  "youghal-lawn-tennis-club": {
+    "tsClubId": "3AACDBB9-4789-4F31-A444-66B0604853E4",
+    "name": "Youghal Lawn Tennis Club"
+  },
+  "st-annes-waterford-tc": {
+    "tsClubId": "EDD07713-2CD2-4A9C-83AC-FFCC0395D9E3",
+    "name": "St Anne's Waterford TC"
+  },
+  "sundays-well-btc": {
+    "tsClubId": "CAC67C73-A80C-440D-98A9-283F6DEAE9B2",
+    "name": "Sunday's Well B&TC"
+  }
+}

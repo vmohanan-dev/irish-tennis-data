@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env.local
+scrapers/data/dltc-cache/
+scrapers/data/ti-cache/
+scrapers/data/dltc-sync-summary.json
+scrapers/data/ti-sync-summary.json

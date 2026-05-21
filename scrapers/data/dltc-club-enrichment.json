@@ -1,0 +1,1156 @@
+[
+  {
+    "seeded_slug": "arklow-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7de",
+    "dltc_name": "Arklow LTC",
+    "address": "Arklow Lawn Tennis Club, Coolgreany Road, Arklow, Co. Wicklow",
+    "location": "Co. Wicklow",
+    "latitude": 52.798254,
+    "longitude": -6.167646,
+    "website_url": "http://www.arklowlawntennisclub.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "ashbrook-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7df",
+    "dltc_name": "Ashbrook LTC",
+    "address": "Ashbrook Tennis Club, Bushes Lane, Rear Grosvenor Road, Rathgar, Co. Dublin, D6",
+    "location": "Co. Dublin",
+    "latitude": 53.319018,
+    "longitude": -6.273599,
+    "website_url": "http://www.ashbrooktennisclub.ie/",
+    "contact_email": "info@ashbrooktennisclub.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "bective-tc",
+    "alt_slugs": [
+      "bective-tennis"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b7e0",
+    "dltc_name": "Bective Lawn Tennis Club",
+    "address": "Bective LTC, Energia Park, Donnybrook Road, Donnybrook, D04 A0P1",
+    "location": "Donnybrook",
+    "latitude": 53.321374,
+    "longitude": -6.232641,
+    "website_url": "https://bectivetennis.com",
+    "contact_email": "info@bective-tennis.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "brookfield-tc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e2",
+    "dltc_name": "Brookfield LTC",
+    "address": "Brookfield Lawn Tennis Club, Palmerston Park, Dublin 6, Co. Dublin, DO6 EY73",
+    "location": "Co. Dublin",
+    "latitude": 53.313599,
+    "longitude": -6.262049,
+    "website_url": "http://www.brookfieldtennis.com",
+    "contact_email": "tennis@brookfieldtennis.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "carrickmines-croquet-lawn-tennis-club",
+    "alt_slugs": [
+      "carrickmines-c-ltc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b7e4",
+    "dltc_name": "Carrickmines LTC",
+    "address": "Glenamuck Road, Carrickmines, Dublin 18, Co. Dublin, 18",
+    "location": "Co. Dublin",
+    "latitude": 53.2560080677578,
+    "longitude": -6.17214576721187,
+    "website_url": "http://www.carrickmines.com",
+    "contact_email": "info@carrickmines.com",
+    "match_confidence": "slug",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "castleknock-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e5",
+    "dltc_name": "Castleknock LTC",
+    "address": "Navan Road, Castleknock, Dublin, Co. Dublin, 15",
+    "location": "Co. Dublin",
+    "latitude": 53.381085,
+    "longitude": -6.362717,
+    "website_url": "http://www.cltc.ie",
+    "contact_email": "office@cltc.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "celbridge-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e6",
+    "dltc_name": "Celbridge LTC",
+    "address": "Hazelhatch Road, Celbridge, Co. Kildare, W23 CH01",
+    "location": "Co. Kildare",
+    "latitude": 53.328217,
+    "longitude": -6.529175,
+    "website_url": "http://www.celbridgetennis.ie",
+    "contact_email": "club@celbridgetennis.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "charleville-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e7",
+    "dltc_name": "Charleville LTC",
+    "address": "Charleville LTC, Whitworth Road, Glasnevin, Co. Dublin, D9",
+    "location": "Co. Dublin",
+    "latitude": 53.364469,
+    "longitude": -6.270139,
+    "website_url": "http://www.charlevilleltc.com",
+    "contact_email": "info@charlevilleltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "clane-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e8",
+    "dltc_name": "Clane LTC",
+    "address": "Clane Lawn Tennis Club, Dublin Road, Capdoo Commons, Clane, Co. Kildare, W91 W660",
+    "location": "Co. Kildare",
+    "latitude": 53.292833,
+    "longitude": -6.683038,
+    "website_url": "http://www.clanetennisclub.com",
+    "contact_email": "membership@clanetennisclub.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "clontarf-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ea",
+    "dltc_name": "Clontarf LTC",
+    "address": "Clontarf Lawn Tennis Club, Oulton Road, Clontarf, Co. Dublin, D03YY86",
+    "location": "Co. Dublin",
+    "latitude": 53.361396,
+    "longitude": -6.204264,
+    "website_url": "http://clontarfltc.com",
+    "contact_email": "info@clontarfltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "co-wicklow-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7eb",
+    "dltc_name": "Co. Wicklow LTC",
+    "address": "Co. Wicklow Lawn Tennis Club, Vevay Road, Bray, Co. Wicklow, A98 KP57",
+    "location": "Co. Wicklow",
+    "latitude": 53.190193,
+    "longitude": -6.104206,
+    "website_url": "http://www.cowicklowltc.com",
+    "contact_email": "info@cowicklowltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "de-vesci-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ec",
+    "dltc_name": "De Vesci LTC",
+    "address": "De Vesci Lawn Tennis Club, Sloperton, Monkstown, Co. Dublin, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.294109,
+    "longitude": -6.147111,
+    "website_url": "http://www.devesci.net",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "deerpark-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ed",
+    "dltc_name": "Deerpark LTC",
+    "address": "Deer Park Tennis Club, Deerpark, Mount Merrion, Co. Dublin, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.294611,
+    "longitude": -6.215596,
+    "website_url": "http://www.deerparkltc.com/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "donnybrook-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ee",
+    "dltc_name": "Donnybrook LTC",
+    "address": "Brookvale Road, Donnybrook, Dublin 4, Co. Dublin, DO4YH10",
+    "location": "Co. Dublin",
+    "latitude": 53.319783,
+    "longitude": -6.234203,
+    "website_url": "http://www.donnybrookltc.ie",
+    "contact_email": "info@donnybrookltc.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "elm-park-gsc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f1",
+    "dltc_name": "Elm Park LTC",
+    "address": "Nutley House, Nutley Lane, Dublin 4, Co. Dublin, 4",
+    "location": "Co. Dublin",
+    "latitude": 53.315093,
+    "longitude": -6.220142,
+    "website_url": "http://www.elmparkgolfandsportsclub.ie/tennis.php",
+    "contact_email": "tennisadmin@elmpark.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "glasnevin-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f2",
+    "dltc_name": "Glasnevin LTC",
+    "address": "Glasnevin LTC, Ballymun Road, Glasnevin, Co. Dublin, Dublin 9",
+    "location": "Co. Dublin",
+    "latitude": 53.381956,
+    "longitude": -6.267156,
+    "website_url": "www.glasnevintennis.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "glenageary-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f3",
+    "dltc_name": "Glenageary LTC",
+    "address": "Silchester Road, Glenageary, Co. Dublin, Co. Dublin, A96 YY20",
+    "location": "Co. Dublin",
+    "latitude": 53.28227,
+    "longitude": -6.128411,
+    "website_url": "http://www.glenagearyltc.ie",
+    "contact_email": "secretary@glenagearyltc.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "greystones-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f5",
+    "dltc_name": "Greystones LTC",
+    "address": "Greystones Lawn Tennis Club, Mill Road, Greystones, Co. Wicklow, A63 RP29",
+    "location": "Co. Wicklow",
+    "latitude": 53.132271,
+    "longitude": -6.069107,
+    "website_url": "https://greystonesltc.ie/",
+    "contact_email": "admin@greystonesltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "lansdowne-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f9",
+    "dltc_name": "Lansdowne LTC",
+    "address": "Londonbridge Road, Dubln 4, D04 X0E8",
+    "location": null,
+    "latitude": 53.337623233443225,
+    "longitude": -6.226168158408583,
+    "website_url": "http://www.lansdowneltc.com",
+    "contact_email": "info@lansdowneltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "leopardstown-tennis-club",
+    "alt_slugs": [
+      "leopardstown-tc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b7fc",
+    "dltc_name": "Leopardstown LTC",
+    "address": "59 Leopardstown Grove, Leopardstown, Co. Dublin, A94 H271",
+    "location": "Co. Dublin",
+    "latitude": 53.279132,
+    "longitude": -6.193877,
+    "website_url": "http://www.leopardstowntennisclub.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "malahide-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7fd",
+    "dltc_name": "Malahide LTC",
+    "address": "The Square, Malahide, Co Dublin, K36 TD90",
+    "location": "Co Dublin",
+    "latitude": 53.451448,
+    "longitude": -6.150115,
+    "website_url": "http://www.mltcc.com",
+    "contact_email": "admin@mltcc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "mount-pleasant-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b800",
+    "dltc_name": "Mount Pleasant LTC",
+    "address": "Mount Pleasant Square, Ranelagh, Dublin 6, D06 WV34",
+    "location": "Dublin 6",
+    "latitude": 53.327455,
+    "longitude": -6.259555,
+    "website_url": "http://www.mountpleasantltc.ie",
+    "contact_email": "admin@mountpleasantltc.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "naas-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b801",
+    "dltc_name": "Naas LTC",
+    "address": "Greenaun, Dublin Road, Naas, Co. Kildare, Eircode:  W91 HV02",
+    "location": "Co. Kildare",
+    "latitude": 53.225883,
+    "longitude": -6.654515,
+    "website_url": "http://www.naasltc.net",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "navan-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b802",
+    "dltc_name": "Navan LTC",
+    "address": "Navan Tennis Club, Swan Lane, Balreask Old, Navan, Co. Meath, Co. Meath",
+    "location": "Co. Meath",
+    "latitude": 53.638643,
+    "longitude": -6.670324,
+    "website_url": "http://www.navantennisclub.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "newtownpark-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b803",
+    "dltc_name": "Newtown Park Tennis Club",
+    "address": "Newtown Park Tennis Club, Springhill Avenue, Blackrock, Co. Dublin, A94 Y997",
+    "location": "Co. Dublin",
+    "latitude": 53.285073,
+    "longitude": -6.174802,
+    "website_url": "http://newtownparktennis.com/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "rathgar-tennis-club",
+    "alt_slugs": [
+      "rathgar-tc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b805",
+    "dltc_name": "Rathgar Tennis Club",
+    "address": "Herzog Park, Orwell Road, Rathgar, Dublin 6, DO6 YH48",
+    "location": "Dublin 6",
+    "latitude": 53.310271,
+    "longitude": -6.27612,
+    "website_url": "http://www.rathgartennis.ie",
+    "contact_email": "rathgartennis@outlook.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "rockfield",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b807",
+    "dltc_name": "Rockfield LTC",
+    "address": "Rockfield LTC, Rockfield Park, Artane, Co. Dublin, D5",
+    "location": "Co. Dublin",
+    "latitude": 53.381452,
+    "longitude": -6.219177,
+    "website_url": null,
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location"
+    ]
+  },
+  {
+    "seeded_slug": "shankill-tennis-club",
+    "alt_slugs": [
+      "shankill-tc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b809",
+    "dltc_name": "Shankill LTC",
+    "address": "Shankill Tennis Club, Quinn's Road, Shankill, Co. Dublin, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.231584,
+    "longitude": -6.113541,
+    "website_url": "http://www.shankilltennisclub.com",
+    "contact_email": "info@shankilltennisclub.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "st-marys-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80b",
+    "dltc_name": "St. Marys LTC",
+    "address": "Belmont Avenue, Donnybrook, Dublin 4, DO4 X7F2",
+    "location": "Dublin 4",
+    "latitude": 53.32064,
+    "longitude": -6.240136,
+    "website_url": "http://www.stmarystennisclub.com",
+    "contact_email": "info@stmarystennisclub.com",
+    "match_confidence": "slug",
+    "fields_enriched": [
+      "location",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "sutton-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80e",
+    "dltc_name": "Sutton LTC",
+    "address": "176 Howth Road, Sutton, Dublin 13, D13 H004",
+    "location": "Dublin 13",
+    "latitude": 53.388925,
+    "longitude": -6.10587,
+    "website_url": "http://www.suttonltc.com/",
+    "contact_email": "info@suttonltc.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "swords-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80f",
+    "dltc_name": "Swords LTC",
+    "address": "Swords Town Park, Castle Grounds, Main Street, Swords, Co Dublin",
+    "location": "Co Dublin",
+    "latitude": 53.461405,
+    "longitude": -6.220169,
+    "website_url": "http://www.swordstennisclub.com/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "templeogue-tc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b810",
+    "dltc_name": "Templeogue LTC",
+    "address": "Templeogue Road, Templeogue, Dublin 6W, Co. Dublin, D6W K402",
+    "location": "Co. Dublin",
+    "latitude": 53.298175,
+    "longitude": -6.30424,
+    "website_url": "http://www.templeoguetennis.ie",
+    "contact_email": "info@templeoguetennis.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "trim-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b812",
+    "dltc_name": "Trim Tennis Club",
+    "address": "Trim Tennis Club, Newhaggard Road, Trim, Co. Meath, C15 EV72",
+    "location": "Co. Meath",
+    "latitude": 53.551461,
+    "longitude": -6.797053,
+    "website_url": null,
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location"
+    ]
+  },
+  {
+    "seeded_slug": "wicklow-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b814",
+    "dltc_name": "Wicklow Town Tennis Club",
+    "address": "The Glebe, The Glebe, Main Street, Co. Wicklow, A67KX40",
+    "location": "Co. Wicklow",
+    "latitude": 52.981281,
+    "longitude": -6.048299,
+    "website_url": "www.wicklowtennisclub.com",
+    "contact_email": "info@wicklowtennisclub.com",
+    "match_confidence": "slug",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "fitzwilliam-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b815",
+    "dltc_name": "Fitzwilliam LTC",
+    "address": "Winton Road, Apian Way, Dublin 4, Co. Dublin, D6",
+    "location": "Co. Dublin",
+    "latitude": 53.328044,
+    "longitude": -6.24984,
+    "website_url": "http://www.fltc.ie/",
+    "contact_email": "admin@fltc.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "ratoath-tennis-club",
+    "alt_slugs": [
+      "ratoath-tc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b816",
+    "dltc_name": "Ratoath",
+    "address": "Jamestown Sports Campus, The Avenue, Ratoath, Ratoath, Co. Meath",
+    "location": "Co. Meath",
+    "latitude": 53.501918,
+    "longitude": -6.457636,
+    "website_url": "http://www.ratoathtennisclub.ie/",
+    "contact_email": "enquiries@ratoathtennisclub.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "terenure-cym",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b81b",
+    "dltc_name": "Terenure (CYM)",
+    "address": "Terenure Sports Club, 54 Terenure Road North, Terenure, Co. Dublin, D6W",
+    "location": "Co. Dublin",
+    "latitude": 53.312728,
+    "longitude": -6.28414,
+    "website_url": "http://www.terenuresportsclub.ie/Tennis.htm",
+    "contact_email": "info@terenuresportsclub.ie",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "clontarf-lawn-tennis-club",
+    "alt_slugs": [
+      "clontarf-ltc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b81d",
+    "dltc_name": "Clontarf Parish LTC",
+    "address": "St. John the Baptist Church, Seafield Road, Clontarf, Dublin 3, Co. Dublin, 3",
+    "location": "Co. Dublin",
+    "latitude": 53.3638638684124,
+    "longitude": -6.20242643356323,
+    "website_url": "www.clontarftennis.com",
+    "contact_email": null,
+    "match_confidence": "slug",
+    "fields_enriched": [
+      "location",
+      "latitude",
+      "longitude",
+      "website_url"
+    ]
+  },
+  {
+    "seeded_slug": "balrothery-balbriggan-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b81e",
+    "dltc_name": "Balrothery Tennis Club",
+    "address": "South Glebe Park, Balrothery, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "https://www.balrotherytennis.ie/",
+    "contact_email": "admin@balrotherybalbriggantennisclub.com",
+    "match_confidence": "slug",
+    "fields_enriched": [
+      "location",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "donabate-portrane-tennis-club",
+    "alt_slugs": [
+      "donabate-portrane-tc"
+    ],
+    "dltc_id": "623b024bef56e913b8f5b81f",
+    "dltc_name": "Donabate Portrane",
+    "address": "c/o Donabate Golf Club, New Road, Donabate, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": null,
+    "longitude": null,
+    "website_url": "www.donabatetennis.com",
+    "contact_email": "secretary@donabatetennis.com",
+    "match_confidence": "exact",
+    "fields_enriched": [
+      "location",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "saptc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b820",
+    "dltc_name": "St. Anne's Park Tennis Club",
+    "address": "St. Anne's Park, All Saint's Road, Raheny, Dublin 5, D05 X6Y3",
+    "location": "Dublin 5",
+    "latitude": 53.3743558313512,
+    "longitude": -6.1812047958374,
+    "website_url": "https://www.stannesparktennis.com",
+    "contact_email": "secretary@stannesparktennis.com",
+    "match_confidence": "fuzzy",
+    "fields_enriched": [
+      "latitude",
+      "longitude",
+      "website_url",
+      "contact_email"
+    ]
+  },
+  {
+    "seeded_slug": "carraig-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e3",
+    "dltc_name": "Carraig LTC",
+    "address": "Carraig Tennis Club, Rockfield Park, Blackrock, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.296546,
+    "longitude": -6.17587,
+    "website_url": "http://www.carraigtc.ie/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "alsaa-lawn-tennis-club-altc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7dd",
+    "dltc_name": "ALSAA Lawn Tennis Club (ALTC)",
+    "address": "Old Airport Road, Toberbunny, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.420847,
+    "longitude": -6.231011,
+    "website_url": "https://alsaatennisclub.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "blackrock",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e1",
+    "dltc_name": "Blackrock",
+    "address": "Blackrock Bowling & Tennis Club, Green Road, Blackrock, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.298643,
+    "longitude": -6.185944,
+    "website_url": "http://www.blackrockbtc.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "claremont-railway-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7e9",
+    "dltc_name": "Claremont Railway Lawn Tennis Club",
+    "address": "Railway Union Sports Club, Park Avenue, Dublin 4",
+    "location": null,
+    "latitude": 53.325885,
+    "longitude": -6.209778,
+    "website_url": "http://www.claremontrailwayltc.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "leinster-cricket-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f8",
+    "dltc_name": "Leinster Cricket Club",
+    "address": "Observatory Lane, Lower Rathmines Road, Rathmines, Dublin 6, Lower Rathmines Road, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.326289,
+    "longitude": -6.263337,
+    "website_url": "http://www.lcctennis.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "kilternan-parish-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f7",
+    "dltc_name": "Kilternan Parish LTC",
+    "address": "Enniskerry Road, Kiltiernan",
+    "location": null,
+    "latitude": 53.242939,
+    "longitude": -6.200796,
+    "website_url": null,
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "leixlip-tc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7fb",
+    "dltc_name": "Leixlip TC",
+    "address": "Station Road, Leixlip, Co Kildare",
+    "location": null,
+    "latitude": 53.37073,
+    "longitude": -6.515464,
+    "website_url": "http://www.leixliptennisclub.com/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "meadowvale-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7fe",
+    "dltc_name": "Meadowvale LTC",
+    "address": "Meadowvale LTC, Off Clonkeen Road, Blackrock, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.272246,
+    "longitude": -6.15707,
+    "website_url": "http://www.meadowvaletennis.com/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "dunboyne-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ef",
+    "dltc_name": "Dunboyne LTC",
+    "address": "Dunboyne Tennis Club, Old Kilbride Road, Clonee, Co. Meath",
+    "location": "Co. Meath",
+    "latitude": 53.412241,
+    "longitude": -6.444203,
+    "website_url": "http://www.dunboynetennis.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "laytownbettystown-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7fa",
+    "dltc_name": "Laytown/Bettystown LTC",
+    "address": "Laytown & Bettystown Lawn Tennis Club, Golf Links Road, Bettystown, Co. Meath",
+    "location": "Co. Meath",
+    "latitude": 53.704033,
+    "longitude": -6.247394,
+    "website_url": "https://www.lbltc.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "pslc-portmarnock-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b804",
+    "dltc_name": "PSLC (Portmarnock) LTC",
+    "address": "Portmarnock Sports and Leisure Club, Blackwood Lane, Portmarnock, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.433396,
+    "longitude": -6.139419,
+    "website_url": "http://www.portmarnocktennis.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "sandycove-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b808",
+    "dltc_name": "Sandycove LTC",
+    "address": "Sandycove Tennis and Squash Club, Elton Park, Sandycove, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.285233,
+    "longitude": -6.116791,
+    "website_url": "http://www.sandycovetsc.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "skerries-lawn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80a",
+    "dltc_name": "Skerries Lawn Tennis Club",
+    "address": "Skerries LTC, 4 Beau Piers, Skerries, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.577306,
+    "longitude": -6.110236,
+    "website_url": "http://skerriesltc.org",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "stackallen-lawn-tennis-and-pitch-putt-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80c",
+    "dltc_name": "Stackallen Lawn Tennis and Pitch & Putt Club",
+    "address": "Stackallen Lawn Tennis and Pitch and Putt Club, Pighill, Slane, Co. Meath",
+    "location": "Co. Meath",
+    "latitude": 53.699918,
+    "longitude": -6.592133,
+    "website_url": "http://www.stackallenclub.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "glenalbyn-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f4",
+    "dltc_name": "Glenalbyn Tennis Club",
+    "address": "Glenalbyn Tennis Club, Glenalbyn House, Glenalbyn Road, Stillorgan, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.286597,
+    "longitude": -6.199191,
+    "website_url": "http://www.glenalbyntennisclub.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "dcu",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7f6",
+    "dltc_name": "DCU",
+    "address": "Clubs & Socs Office, The Hub, DCU, Glasnevin, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.385386,
+    "longitude": -6.252624,
+    "website_url": "http://www.dcu.ie/students/clubs.php3?function=1&id=1096977228",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "monkstown-ltc-dublin",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b7ff",
+    "dltc_name": "Monkstown LTC Dublin",
+    "address": "Monkstown Lawn Tennis Club, St. Johns Park, Upper Mounttown, Monkstown, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.287805,
+    "longitude": -6.148066,
+    "website_url": "http://www.monkstownltc.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "david-lloyd-riverview",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b806",
+    "dltc_name": "David Lloyd Riverview",
+    "address": "David Lloyd Dublin Riverview, Beech Hill, Clonskeagh, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.315253,
+    "longitude": -6.235667,
+    "website_url": "http://www.davidlloyd.ie/home/activities/racquets",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "stratford",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b80d",
+    "dltc_name": "Stratford",
+    "address": "Grosvenor Square, Rathmines, Dublin 6, Rathmines, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.3242620508689,
+    "longitude": -6.27277087048958,
+    "website_url": "http://stratfordtennis.ie/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "trackside-ltc",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b811",
+    "dltc_name": "Trackside LTC",
+    "address": "Seagrange Park, Baldoyle, Dublin 13",
+    "location": null,
+    "latitude": 53.392117,
+    "longitude": -6.136554,
+    "website_url": "https://clubspark.net/TracksideLawnTennisClub",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "westwood-leopardstown",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b813",
+    "dltc_name": "Westwood Leopardstown",
+    "address": "West Wood Tennis Club, Leopardstown Race Course, Foxrock, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.263708,
+    "longitude": -6.194458,
+    "website_url": "http://www.westwood.ie/Tennis/Tennis.php",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "tcd",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b819",
+    "dltc_name": "TCD",
+    "address": "Dublin University Lawn Tennis Club, Botany Bay , Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.345146,
+    "longitude": -6.256765,
+    "website_url": "http://www.tennis.tcdlife.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "north-kildare",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b81c",
+    "dltc_name": "North Kildare",
+    "address": "The Maws, Kilcock, Co. Kildare",
+    "location": "Co. Kildare",
+    "latitude": 53.391176089432435,
+    "longitude": -6.643106078483909,
+    "website_url": "https://northkildaretennis.ie/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "ucd",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b818",
+    "dltc_name": "UCD",
+    "address": "UCD Sports Centre, University College Dublin, Belfield, Co. Dublin",
+    "location": "Co. Dublin",
+    "latitude": 53.30807,
+    "longitude": -6.231193,
+    "website_url": "http://www.ucd.ie/tennis/",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "ashbourne-tennis-club",
+    "alt_slugs": [],
+    "dltc_id": "623b024bef56e913b8f5b822",
+    "dltc_name": "Ashbourne Tennis Club",
+    "address": "Ashbourne, Co. Meath, A84 XW98",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "website_url": "http://www.ashbournetennisclub.ie",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  },
+  {
+    "seeded_slug": "enniskerry",
+    "alt_slugs": [],
+    "dltc_id": "68d4fd8aa35dc6d2459e6180",
+    "dltc_name": "Enniskerry",
+    "address": "Bog Meadow, Enniskerry, Co. Wicklow",
+    "location": "Co. Wicklow",
+    "latitude": 53.19419260947532,
+    "longitude": -6.171973835499132,
+    "website_url": "https://enniskerrytennisclub.com",
+    "contact_email": null,
+    "match_confidence": "exact",
+    "fields_enriched": []
+  }
+]
